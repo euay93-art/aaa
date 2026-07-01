@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FPS 매니저: 더 챔피언스</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="logo">FPS Manager <span>PRO</span></div>
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab('dashboard')">대시보드</button>
+            <button class="tab-btn" onclick="switchTab('roster')">로스터 관리</button>
+            <button class="tab-btn" onclick="switchTab('match')">경기장</button>
+            <button class="tab-btn" onclick="switchTab('market')">이적 시장</button>
+            <button class="tab-btn" onclick="switchTab('youth')">유스 아카데미</button>
+            <button class="tab-btn" onclick="switchTab('finance')">구단 재정</button>
+        </div>
+    </header>
+
+    <main class="content-area">
+        <section id="section-dashboard" class="game-section active">
+            <h2>📊 감독 대시보드</h2>
+            <p>팀의 전반적인 상태와 다음 경기 일정을 확인합니다.</p>
+        </section>
+
+        <section id="section-roster" class="game-section">
+            <h2>👥 로스터 및 전술 설정</h2>
+            <p>주전 3인과 서브 2인을 설정하고 무기 포지션을 배분합니다.</p>
+        </section>
+
+        <section id="section-match" class="game-section">
+            <h2>🏟️ 인게임 시뮬레이션</h2>
+            <p>맵 밴픽을 진행하고 실시간 전술 오더를 내립니다.</p>
+            <div id="canvas-container">
+                <div class="placeholder-canvas">Canvas 시뮬레이션 렌더링 영역</div>
+            </div>
+        </section>
+
+        <section id="section-market" class="game-section">
+            <h2>🤝 이적 시장</h2>
+            <p>즉시 전력감인 FA 선수와 타 팀 에이스를 영입합니다.</p>
+        </section>
+
+        <section id="section-youth" class="game-section">
+            <h2>🌱 유스 아카데미</h2>
+            <p>미래의 프랜차이즈 스타를 발굴하고 1군으로 콜업합니다.</p>
+        </section>
+
+        <section id="section-finance" class="game-section">
+            <h2>💰 구단 재정 및 스폰서</h2>
+            <p>스폰서 계약과 굿즈 수익, 구단 운영비를 관리합니다.</p>
+        </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/team.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/match.js"></script> 
+    <script src="js/main.js"></script>
+</body>
+</html>
